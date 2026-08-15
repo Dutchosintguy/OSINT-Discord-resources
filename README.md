@@ -28,7 +28,7 @@ Discord official website: https://discord.com/
     
 7. [Discord Bots](https://top.gg/) > Search for Discord bots
 
-8. [Discord Me](http://discord.me) > Search public Discord servers
+8. [Discord Me](https://discord.me) > Search public Discord servers
 
 9. [Discord portal](http://discordportal.com) > Search discord servers
 
@@ -41,6 +41,7 @@ Discord official website: https://discord.com/
 ## Discord OSINT attack surface by Sinwindie
 
 [Discord OSINT attack Surface PDF](https://github.com/sinwindie/OSINT/blob/master/Discord/Discord%20OSINT%20Attack%20Surface.pdf) > PDF document with attack surface options
+[Xquik](https://github.com/Xquik-dev/x-twitter-scraper)
 
 
 ## Searching using the discord native searchbar
